@@ -1,0 +1,18 @@
+.footer {
+  border-top: 4px solid var(--bg-3);
+  background: #07070f;
+  padding: 32px 28px;
+  text-align: center;
+  margin-top: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.footRow {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-dimmer);
+  letter-spacing: 1px;
+}
+
+.grn { color: var(--green); }

@@ -1,0 +1,95 @@
+.topnav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: rgba(13,13,26,0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid var(--bg-3);
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  font-family: var(--pixel);
+  font-size: 12px;
+  color: var(--gold);
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.dot {
+  width: 14px; height: 14px;
+  background: var(--red);
+  box-shadow:
+    4px 0 0 var(--gold),
+    0 4px 0 var(--green),
+    4px 4px 0 var(--blue);
+  flex-shrink: 0;
+}
+
+.navWorlds {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.navWorlds a {
+  font-family: var(--pixel);
+  font-size: 9px;
+  color: var(--ink-dim);
+  text-decoration: none;
+  padding: 10px 12px;
+  border: 2px solid transparent;
+  background: transparent;
+  transition: all 0.15s ease;
+  display: block;
+  letter-spacing: 1px;
+}
+
+.navWorlds a:hover,
+.navWorlds a.active {
+  color: var(--gold);
+  border-color: var(--bg-3);
+  background: var(--bg-2);
+  transform: translateY(-2px);
+}
+
+.coinCounter {
+  font-family: var(--pixel);
+  font-size: 11px;
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 2px solid var(--bg-3);
+  background: var(--bg-2);
+  white-space: nowrap;
+}
+
+.coin {
+  width: 14px; height: 14px;
+  background: var(--gold);
+  border-radius: 50%;
+  box-shadow: inset -3px -3px 0 #c9a500, inset 2px 2px 0 #fff5b3;
+  animation: coinSpin 1.4s steps(4) infinite;
+  flex-shrink: 0;
+}
+
+@keyframes coinSpin {
+  0% { transform: scaleX(1); }
+  50% { transform: scaleX(0.2); }
+  100% { transform: scaleX(1); }
+}
+
+@media (max-width: 640px) {
+  .navWorlds { display: none; }
+  .topnav { gap: 12px; }
+}
